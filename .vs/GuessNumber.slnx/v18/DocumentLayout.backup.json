@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\SvitlanaMykytiuk\\source\\repos\\GuessNumber\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AA686725-1D00-6EBC-27D1-578200AAEE3A}|GuessNumber\\GuessNumber.vbproj|c:\\users\\svitlanamykytiuk\\source\\repos\\guessnumber\\guessnumber\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{AA686725-1D00-6EBC-27D1-578200AAEE3A}|GuessNumber\\GuessNumber.vbproj|solutionrelative:guessnumber\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{AA686725-1D00-6EBC-27D1-578200AAEE3A}|GuessNumber\\GuessNumber.vbproj|c:\\users\\svitlanamykytiuk\\source\\repos\\guessnumber\\guessnumber\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{AA686725-1D00-6EBC-27D1-578200AAEE3A}|GuessNumber\\GuessNumber.vbproj|solutionrelative:guessnumber\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA686725-1D00-6EBC-27D1-578200AAEE3A}|GuessNumber\\GuessNumber.vbproj|c:\\users\\svitlanamykytiuk\\source\\repos\\guessnumber\\guessnumber\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AA686725-1D00-6EBC-27D1-578200AAEE3A}|GuessNumber\\GuessNumber.vbproj|solutionrelative:guessnumber\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,11 +18,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.vb",
               "DocumentMoniker": "C:\\Users\\SvitlanaMykytiuk\\source\\repos\\GuessNumber\\GuessNumber\\Form1.vb",
               "RelativeDocumentMoniker": "GuessNumber\\Form1.vb",
@@ -35,7 +35,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Form1.vb [Entwurf]",
               "DocumentMoniker": "C:\\Users\\SvitlanaMykytiuk\\source\\repos\\GuessNumber\\GuessNumber\\Form1.vb",
               "RelativeDocumentMoniker": "GuessNumber\\Form1.vb",
